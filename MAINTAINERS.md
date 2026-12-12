@@ -35,6 +35,7 @@ Please keep the table sorted.
 | Daneyon Hansen | danehans | agentgateway | Solo.io |
 | Jacob Bohanon | jbohanon | agentgateway | Solo.io |
 | Dong Jiang | dongjiang1989 | agentgateway | iFlytek |
+| Ian Davies | iandvt | agentgateway, website | Microsoft |
 
 ## Contributors
 
